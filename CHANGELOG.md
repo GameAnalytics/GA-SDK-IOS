@@ -2,6 +2,16 @@
 
 All notable changes to this project will be documented in this file.
 
+## [5.2.0]
+
+### Added
+
+- `setEnabledAdvertisingIdTracking:` to opt out of advertising identifier (IDFA) tracking. Call `[GameAnalytics setEnabledAdvertisingIdTracking:NO]` before initializing the SDK and it never reads the IDFA, sends an empty `ios_idfa`, flags events as limited ad tracking and never sends requests to `tracking.gameanalytics.com`, even when the app has App Tracking Transparency authorization (for example because an ad network requested it). Enabled by default, so existing integrations are unchanged. The setting is not persisted and has to be set on every launch.
+
+### Changed
+
+- The IDFA is removed from locally queued events before they are sent whenever the SDK is not allowed to collect it at that moment (App Tracking Transparency authorization was revoked, or advertising identifier tracking is disabled).
+
 ## [5.1.0]
 
 ### Added
