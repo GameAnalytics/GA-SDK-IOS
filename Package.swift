@@ -16,8 +16,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "GameAnalytics",
-            url: "https://github.com/GameAnalytics/GA-SDK-IOS/releases/download/5.1.0/GameAnalytics.xcframework.zip",
-            checksum: "26e996a384e435f23defd13c7fe457264416d58d98ecba5f9836a94855b4e0e4"
+            url: "https://github.com/GameAnalytics/GA-SDK-IOS/releases/download/5.2.0/GameAnalytics.xcframework.zip",
+            checksum: "7973064e78dad559b3d0531c6b8aaf10d328e168cbd2aeaa529e532d234e58cf"
         )
     ]
 )
